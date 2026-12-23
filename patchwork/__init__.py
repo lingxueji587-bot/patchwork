@@ -1,0 +1,18 @@
+from .core import (  # noqa: F401
+    SCHEMA_VERSION,
+    Patch,
+    PatchError,
+    PatchSet,
+    __version__,
+    apply,
+    diff_bytes,
+    diff_to_patchset,
+    hex_to_bytes,
+    load_patchset,
+    parse_offset,
+    patchset_from_dict,
+    revert,
+    sha256_hex,
+    validate,
+    verify,
+)

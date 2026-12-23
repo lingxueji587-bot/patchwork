@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "name": "silverfox-skip-ed25519-verify",
+  "description": "Bypass the Ed25519 response-verification branch in the SilverFox / ValleyRAT loader (offset 0x31254) for lab protocol testing. Offset is a file offset in the loader image; confirm it against your own copy.",
+  "sha256": null,
+  "patches": [
+    {
+      "offset": "0x31254",
+      "original": "85c0",
+      "patched": "31c0",
+      "note": "test eax,eax -> xor eax,eax: the verification result becomes zero (treated as success), so the XOR response path is taken"
+    }
+  ]
+}

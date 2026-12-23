@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchwork"
+version = "0.1.0"
+description = "Byte-patch definitions: apply, verify, revert and diff fixed-size buffers (lab use, e.g. the SilverFox 0x31254 bypass)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "silverfox-oss"}]
+keywords = ["patch", "binary-analysis", "reverse-engineering", "malware-analysis", "jailbreak-lab"]
+
+[project.scripts]
+patchwork = "patchwork.cli:main"
+
+[tool.setuptools]
+packages = ["patchwork"]
